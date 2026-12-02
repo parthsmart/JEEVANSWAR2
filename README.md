@@ -1,11 +1,11 @@
-<div align="center">
+# JeevanSwar
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+A Hindi-first, voice-enabled Android medicine diary and daily living planner for seniors and families in India, built natively with Kotlin and Jetpack Compose.
 
-  <h1>Built with AI Studio</h2>
+## Features
 
-  <p>The fastest path from prompt to production with Gemini.</p>
-
-  <a href="https://aistudio.google.com/apps">Start building</a>
-
-</div>
+- **Today & Reminders**: Displays Amma’s daily schedule across Morning, Afternoon, Evening, and Night slots with a Next Dose hero card, daily progress indicator, Demo Mode reminder simulation (mark Taken, Snooze 10 min, Skip, or speak a response), planner tasks, and guided Chair Yoga & Meditation sessions.
+- **Prescription Reader**: Add medicines via Android Photo Picker, Camera capture (on-device ML Kit Latin + Devanagari text recognition), speech, manual entry, or an optional HTTPS Gemini server. Includes the prepared demo prescription with handwritten comparison and audio playback.
+- **Tell JeevanSwar (Voice Review)**: Speak or type multiple updates at once (BP & pulse, symptoms, wellness notes, refill/help requests, planner appointments, or medicine dose actions) and review before saving.
+- **Health, Connect, Care & Family**: Track vitals, wellness, symptoms, Doctor Connect, sample companion/group profiles, emergency 112 dialing, trusted WhatsApp contact, one-time location preview, and an on-device Family Dashboard.
+- **Multilingual & Offline-First**: Instant switching between Hindi (`हिन्दी`), English, Marathi (`मराठी`), and Tamil (`தமிழ்`) with native Android `TextToSpeech` and `SpeechRecognizer`. No login or API key is required.

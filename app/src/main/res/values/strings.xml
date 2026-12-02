@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">JeevanSwar</string>
+    <string name="app_brand_hindi">जीवनस्वर</string>
+    <string name="disclaimer_text">JeevanSwar is a reminder tool, not medical advice.</string>
+    <string name="doctor_advice_line">Apne doctor se poochhein agar koi doubt ho.</string>
+    <string name="notification_channel_name">Medicine reminders</string>
+    <string name="cd_app_logo">JeevanSwar logo</string>
+    <string name="cd_amma_illustration">Illustration of Amma with her daily schedule</string>
+    <string name="cd_handwriting_sample">Four handwritten medicine entries on sample prescription</string>
+    <string name="cd_close_dialog">Close</string>
+    <string name="cd_settings">Settings</string>
+    <string name="cd_dismiss_disclaimer">Dismiss disclaimer</string>
+    <string name="cd_remove_item">Remove</string>
+</resources>
